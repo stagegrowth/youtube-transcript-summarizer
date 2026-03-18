@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.claude/
+output/audio/*
+output/transcripts/*
+output/summaries/*
+!.gitkeep
